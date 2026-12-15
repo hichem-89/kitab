@@ -192,6 +192,7 @@ th,td{padding:8px;border-bottom:1px solid var(--line);text-align:start;vertical-
 .revbanner{background:#fff0c7;color:#5c4100;border-radius:14px;padding:10px 14px;font-weight:700;margin-bottom:10px}
 .chk,form.f label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:15px}
 .chk input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--brand)}
+.mydata{max-height:58vh;overflow:auto}.mydata h4{margin:16px 0 6px;font-size:16px}.mydata .dr{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}.mydata .dr span{color:var(--mute)}.mydata .dr b{text-align:end;font-weight:600}
 .dump{background:var(--soft);border-radius:12px;padding:12px;max-height:45vh;overflow:auto;font-size:12px;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere}
 .rules h3{font-size:17px;margin:14px 0 4px}.rules p{margin:0}
 .wishbar{flex-wrap:wrap;gap:6px;align-items:center}
@@ -348,6 +349,8 @@ onb1T:"كتابك القديم، مغامرة جديدة", onb1P:"بدّل ال�
 Object.assign(T.ar, {inst:"📲 تثبيت", instT:"ثبّت «كتاب لكتاب» على هاتفك", instIos:["اضغط على زر المشاركة ⬆️ في أسفل Safari.","اختر «إضافة إلى الشاشة الرئيسية».","اضغط «إضافة»، وتلقى الأيقونة مع تطبيقاتك."], instOther:["افتح قائمة المتصفح ⋮ (في الأعلى).","اختر «تثبيت التطبيق» ولا «إضافة إلى الشاشة الرئيسية».","وافق، وتلقى الأيقونة مع تطبيقاتك."], instOk:"تثبّت التطبيق ✓", ok:"فهمت"});
 Object.assign(T.ar, {invite:"رمز الدعوة", inviteHint:"هذا التطبيق خاص بالأصدقاء. اطلب الرمز من الشخص اللي بعثلك الرابط.", eInvite:"رمز الدعوة غالط.", eConfirm:"بعثنالك رسالة على بريدك: افتح الرابط باش تفعّل حسابك، ومن بعد ادخل.", eNet:"ما كاش اتصال بالإنترنت. عاود بعد شوية.", eServer:"صرا مشكل في الخادم. عاود بعد شوية.", eDenied:"هاد العملية ما هيش مسموحة."});
 Object.assign(T.fr, {invite:"Code d'invitation", inviteHint:"Cette application est réservée aux amis. Demandez le code à la personne qui vous a envoyé le lien.", eInvite:"Code d'invitation incorrect.", eConfirm:"Nous vous avons envoyé un e-mail : ouvrez le lien pour activer votre compte, puis connectez-vous.", eNet:"Pas de connexion internet. Réessayez dans un moment.", eServer:"Problème du serveur. Réessayez dans un moment.", eDenied:"Cette action n'est pas autorisée."});
+Object.assign(T.ar, {myDataHint2:"هذا ملخص لكل ما يحفظه التطبيق عنك. تقدر تحمّل نسخة كاملة في ملف.", dbAccount:"حسابك", dbJoined:"تاريخ التسجيل", dbConsent:"وافقت على سياسة الخصوصية", dbRole:"نوع الحساب", dbUser:"مستخدم", dbBooks:"كتبك", dbShown:"معروض", dbHidden:"مخفي", dbReserved:"محجوز في تبادل", dbNone:"لا شيء", dbKids:"أطفالك", dbWishes:"تنبيهاتك", dbEx:"تبادلاتك", dbActive:"جارية", dbOther:"ملغاة أو منتهية", dbOther2:"نشاطك", dbMsgs:"رسائل بعثتها", dbRatingsRec:"تقييمات وصلتك", dbRatingsGiven:"تقييمات عطيتها", dbReports:"بلاغات بعثتها", dbNoAddr:"ما نحفظوش عنوانك ولا رقم هاتفك ولا موقعك.", dbDownload:"تحميل نسخة (ملف)", dbDlDone:"تحمّل الملف ✓", close2:"إغلاق", plOther:"✏️ مكان آخر…", plOtherL:"اكتب المكان", plOtherPh:"مثلاً: قدّام مسجد الحي، مقهى…", plOtherNeed:"اكتب المكان أولاً."});
+Object.assign(T.fr, {myDataHint2:"Voici le résumé de tout ce que l'appli conserve sur vous. Vous pouvez télécharger une copie complète.", dbAccount:"Votre compte", dbJoined:"Inscrit le", dbConsent:"Politique de confidentialité acceptée", dbRole:"Type de compte", dbUser:"Utilisateur", dbBooks:"Vos livres", dbShown:"Proposé", dbHidden:"Masqué", dbReserved:"Réservé dans un échange", dbNone:"Rien", dbKids:"Vos enfants", dbWishes:"Vos alertes", dbEx:"Vos échanges", dbActive:"En cours", dbOther:"Annulés ou expirés", dbOther2:"Votre activité", dbMsgs:"Messages envoyés", dbRatingsRec:"Notes reçues", dbRatingsGiven:"Notes données", dbReports:"Signalements envoyés", dbNoAddr:"Nous ne gardons ni votre adresse, ni votre téléphone, ni votre position.", dbDownload:"Télécharger une copie (fichier)", dbDlDone:"Fichier téléchargé ✓", close2:"Fermer", plOther:"✏️ Autre lieu…", plOtherL:"Écrivez le lieu", plOtherPh:"ex. devant la mosquée du quartier, un café…", plOtherNeed:"Écrivez d'abord le lieu."});
 Object.assign(T.fr, {inst:"📲 Installer", instT:"Installer Kitab li Kitab sur votre téléphone", instIos:["Appuyez sur le bouton Partager ⬆️ en bas de Safari.","Choisissez « Sur l'écran d'accueil ».","Appuyez sur « Ajouter » : l'icône apparaît avec vos applications."], instOther:["Ouvrez le menu du navigateur ⋮ (en haut).","Choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil ».","Validez : l'icône apparaît avec vos applications."], instOk:"Application installée ✓", ok:"Compris"});
 Object.assign(T.fr, {
 fav:"♡ Sauver", faved:"♥ Sauvé", share:"📤 Partager", edit:"✏️ Modifier", shareTxt:(b)=>`« ${b} » est disponible à l'échange sur Kitab li Kitab`, copiedL:"Lien copié ✓", favAdd:"Ajouté aux favoris ♥", favDel:"Retiré des favoris",
@@ -990,8 +993,26 @@ document.addEventListener("click", e => {
   if (a === "hide") run(() => { api.adminHide(x); api.closeReport(y); });
   if (a === "dismiss") run(() => api.closeReport(x));
   if (a === "review") { try { api.openReported(x); go("review", x); } catch (k) { toast(t(typeof k === "string" ? k : "revDenied")); } }
-  if (a === "myData") { const json = JSON.stringify(api.exportMine(), null, 2);
-    openSheet(`<h3>${t("myDataT")}</h3><p class="hint">${t("myDataHint")}</p><pre class="dump" id="dump">${esc(json)}</pre><div class="acts"><button class="pri" data-act="copyData">${t("copy")}</button><button data-act="close">${t("cancel")}</button></div>`); }
+  if (a === "myData") { const d = api.exportMine(), m = me(), dt = v => v ? new Date(v).toLocaleDateString(L === "ar" ? "ar-DZ" : "fr-DZ", {day:"numeric", month:"long", year:"numeric"}) : "—";
+    const row = (k, v) => `<div class="dr"><span>${k}</span><b>${v}</b></div>`;
+    const bst = b => t(lockedBy(b.id) ? "dbReserved" : b.status === "available" ? "dbShown" : "dbHidden");
+    const mine = db.books.filter(b => b.owner === m.id);
+    const ex = d.exchanges, cnt = st => ex.filter(x => x.status === st).length;
+    const rg = d.ratingsReceived, avg = rg.length ? (rg.reduce((a, x) => a + x.stars, 0) / rg.length).toFixed(1) : "—";
+    const wishTxt = w => w.kind === "school" ? `${nm(LEVELS, w.level)}${w.subj ? " · " + nm(SUBJ, w.subj) : ""}` : `«${esc(w.q)}»`;
+    openSheet(`<h3>${t("myDataT")}</h3><p class="hint">${t("myDataHint2")}</p><div class="mydata">
+      <h4>👤 ${t("dbAccount")}</h4>${row(t("name"), esc(m.name))}${row(t("email"), `<span dir="ltr">${esc(m.email)}</span>`)}${row(t("area"), nm(AREAS, m.area))}
+        ${row(t("dbJoined"), dt(m.created))}${row(t("dbConsent"), dt(m.consentAt) + " · v" + esc(m.policyV || POLICY_VERSION))}${row(t("dbRole"), t(m.role === "admin" ? "admin" : "dbUser"))}
+      <h4>📚 ${t("dbBooks")} (${mine.length})</h4>${mine.map(b => row(esc(bTitle(b)), bst(b))).join("") || `<p class="hint">${t("dbNone")}</p>`}
+      ${(m.kids || []).length ? `<h4>🧒 ${t("dbKids")}</h4>${m.kids.map(k => row(esc(k.label) || "—", nm(LEVELS, k.level))).join("")}` : ""}
+      <h4>🔔 ${t("dbWishes")} (${d.wishes.length})</h4>${d.wishes.map(w => row(wishTxt(w), "")).join("") || `<p class="hint">${t("dbNone")}</p>`}
+      <h4>🔄 ${t("dbEx")} (${ex.length})</h4>${row(t("st_completed"), cnt("completed"))}${row(t("dbActive"), cnt("pending") + cnt("accepted"))}${row(t("dbOther"), ex.length - cnt("completed") - cnt("pending") - cnt("accepted"))}
+      <h4>💬 ${t("dbOther2")}</h4>${row(t("dbMsgs"), d.messagesSent.length)}${row(t("dbRatingsRec"), rg.length ? `${avg} ★ (${rg.length})` : "—")}${row(t("dbRatingsGiven"), d.ratingsGiven.length)}${row(t("dbReports"), d.reportsSent.length)}
+      <p class="hint" style="margin-top:12px">🔒 ${t("dbNoAddr")}</p></div>
+      <div class="acts"><button class="pri" data-act="dlData">📥 ${t("dbDownload")}</button><button data-act="close">${t("close2")}</button></div>`); }
+  if (a === "dlData") { const d = api.exportMine(), m = me(); const clean = {...d, profile: {name: m.name, email: m.email, area: m.area, role: m.role, created: new Date(m.created).toISOString(), kids: m.kids || []}};
+    const blob = new Blob([JSON.stringify(clean, null, 2)], {type: "application/json"}), url = URL.createObjectURL(blob), a2 = document.createElement("a");
+    a2.href = url; a2.download = "kitab-mes-donnees.json"; document.body.appendChild(a2); a2.click(); a2.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000); toast(t("dbDlDone")); }
   if (a === "copyData") { const txt = $("#dump")?.textContent || ""; navigator.clipboard?.writeText(txt).then(() => { el.textContent = t("copied"); }).catch(() => { const r = document.createRange(); r.selectNodeContents($("#dump")); getSelection().removeAllRanges(); getSelection().addRange(r); }); }
   if (a === "delAcc") openSheet(`<h3>${t("delT")}</h3><p>${t("delBody")}</p><div class="acts"><button class="dan" style="background:var(--bad);color:#fff" data-act="delYes">${t("delConfirm")}</button><button data-act="close">${t("cancel")}</button></div>`);
   if (a === "delYes") { try { api.deleteMe(); closeSheet(); screen = "discover"; authTab = "login"; render(); toast(t("delDone")); } catch (k) { closeSheet(); toast(t(typeof k === "string" ? k : "eFill")); } }
@@ -1075,7 +1096,8 @@ document.addEventListener("click", async e => {
       <label>${t("desc")}<textarea name="desc" rows="2" maxlength="300">${esc(b.desc || "")}</textarea></label>
       <p class="err"></p><div class="acts"><button class="pri">${t("saveEd")}</button><button type="button" data-act="close">${t("cancel")}</button></div></form>`); }
   if (a === "meet") openSheet(`<h3>${t("meetT")}</h3><p class="hint">${t("meetHint")}</p><form class="f" data-form="meet" data-id="${x}">
-      <div class="places">${[1,2,3,4,5].map(i => `<label><input type="radio" name="pl" value="pl${i}" ${i === 1 ? "checked" : ""}>${t("pl" + i)}</label>`).join("")}</div>
+      <div class="places">${[1,2,3,4,5].map(i => `<label><input type="radio" name="pl" value="pl${i}" ${i === 1 ? "checked" : ""}>${t("pl" + i)}</label>`).join("")}<label><input type="radio" name="pl" value="other">${t("plOther")}</label></div>
+      <label id="plOtherBox" hidden>${t("plOtherL")}<input name="plTxt" maxlength="80" placeholder="${t("plOtherPh")}"></label>
       <label>${t("meetDay")}<select name="day"><option value="today">${t("today")}</option><option value="tomorrow" selected>${t("tomorrow")}</option><option value="weekend">${t("weekend")}</option></select></label>
       <label>${t("meetTime")}<input type="time" name="hr" dir="ltr"></label>
       <div class="acts"><button class="pri">${t("meetSend")}</button><button type="button" data-act="close">${t("cancel")}</button></div></form>`);
@@ -1083,11 +1105,14 @@ document.addEventListener("click", async e => {
 document.addEventListener("submit", e => { const f = e.target, k = f.dataset.form; if (k !== "edit" && k !== "meet") return; e.preventDefault();
   const d = Object.fromEntries(new FormData(f));
   if (k === "edit") { try { api.editBook(f.dataset.id, d); closeSheet(); toast(t("edited")); render(); } catch (x) { const er = f.querySelector(".err"); if (er) er.textContent = t(typeof x === "string" ? x : "eFill"); } }
-  if (k === "meet") { api.send(f.dataset.id, t("meetMsg", t(d.pl), t(d.day), d.hr || "")); closeSheet(); render(); }
+  if (k === "meet") { const place = d.pl === "other" ? (d.plTxt || "").trim() : t(d.pl);
+    if (!place) { const b = f.querySelector("#plOtherBox input"); b?.focus(); toast(t("plOtherNeed")); return; }
+    api.send(f.dataset.id, t("meetMsg", place, t(d.day), d.hr || "")); closeSheet(); render(); }
 }, true);
 const deepLink = () => { const mt = location.hash.match(/^#b=([\w-]+)/); if (!mt) return; history.replaceState(null, "", location.pathname + location.search);
   if (me() && book(mt[1])) go("book", mt[1]); else pendingDeep = mt[1]; };
 addEventListener("hashchange", deepLink);
+document.addEventListener("change", e => { if (e.target.name === "pl") { const bx = document.getElementById("plOtherBox"); if (bx) { bx.hidden = e.target.value !== "other"; if (!bx.hidden) bx.querySelector("input").focus(); } } });
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeSheet(); });
 $("#lang").addEventListener("click", () => { L = L === "ar" ? "fr" : "ar"; try { localStorage.setItem("kk-lang", L); } catch {} render(); });
 addEventListener("storage", e => { if (e.key === KEY) { try { db = JSON.parse(e.newValue); render(); } catch {} } });
